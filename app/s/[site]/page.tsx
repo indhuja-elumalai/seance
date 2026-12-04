@@ -87,6 +87,9 @@ export default function SeancePage({ params }: { params: Promise<{ site: string 
                   {data.site}
                 </motion.h1>
                 <p className="display text-2xl italic text-bone/80">&ldquo;{data.summon.epitaph}&rdquo;</p>
+                {data.lifespan.status === "alive" && (
+                  <p className="text-sm text-mute">This one still breathes. The séance continues.</p>
+                )}
               </header>
 
               <Reveal><Heartbeat life={data.lifespan} selected={year ?? undefined} onPick={setYear} /></Reveal>

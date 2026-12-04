@@ -25,8 +25,12 @@ const TTL = 30 * 60_000;
 // Golden age: the middle year among the busiest years (avoids early parking pages and
 // late redirect pages when many years tie at 12/12 months).
 function goldenYear(life: Lifespan): number {
-  const max = Math.max(...life.years.map((y) => y.months));
-  const busiest = life.years.filter((y) => y.months === max).map((y) => y.year);
+  const first = life.years[0].year;
+  const last = Number(life.lastSeen.slice(0, 4));
+  const mid = first + Math.floor((last - first) / 2);
+  const early = life.years.filter((y) => y.year <= mid);
+  const max = Math.max(...early.map((y) => y.months));
+  const busiest = early.filter((y) => y.months === max).map((y) => y.year);
   return busiest[Math.floor((busiest.length - 1) / 2)] ?? life.peakYear;
 }
 function goldenTimestamp(ts: string[], year: number) {

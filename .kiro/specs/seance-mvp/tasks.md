@@ -130,20 +130,21 @@ inputs.
 
 Wire the modules into server routes and the AI provider.
 
-- [ ] 5.1 `lib/ai/openai.ts`: `chatJSON(messages)` with JSON response format, model
+- [x] 5.1 `lib/ai/openai.ts`: `chatJSON(messages)` with JSON response format, model
   from `OPENAI_MODEL`, 20s abort, swap-ready for Bedrock.
-- [ ] 5.2 `lib/server/archive.ts`: 12s AbortController timeout on every Wayback
+- [x] 5.2 `lib/server/archive.ts`: 12s AbortController timeout on every Wayback
   call, `ArchiveTimeout`, ~600 KB HTML cap, friendly UA string.
-- [ ] 5.3 `lib/server/guard.ts`: in-memory per-IP fixed-window rate limit + JSON
+- [x] 5.3 `lib/server/guard.ts`: in-memory per-IP fixed-window rate limit + JSON
   error envelope.
-- [ ] 5.4 `POST /api/summon`: zod `{site 3..200}`, normalise, CDX, lifespan,
+- [x] 5.4 `POST /api/summon`: zod `{site 3..200}`, normalise, CDX, lifespan,
   golden-age + last snapshot fetch (parallel), fact extraction, AI summon,
   fallback opening on AI failure, 30-min cache; exact error strings
-  ("This spirit cannot be reached.", "This one still breathes…",
-  "The spirits are slow tonight. Try again.").
-- [ ] 5.5 `POST /api/ask`: zod `{site, facts, lifespan, history, question ≤ 300}`,
+  ("This spirit cannot be reached.", "This one still breathes…" per edited
+  Requirement 2.2 the séance continues with a notice, "The spirits are slow
+  tonight. Try again.").
+- [x] 5.5 `POST /api/ask`: zod `{site, facts, lifespan, history, question ≤ 300}`,
   build messages, AI, `parseReply` fallback on failure.
-- [ ] 5.6 `GET /api/pulse?site=` availability probe.
+- [x] 5.6 `GET /api/pulse?site=` availability probe.
 
 **Acceptance**: curl against the dev server returns a summon for `vine.co` with the
 friendly errors for a live site, an unknown site and a timeout.
@@ -152,26 +153,26 @@ friendly errors for a live site, an unknown site and a timeout.
 
 Build the client the modules and routes feed.
 
-- [ ] 6.1 Landing page (`app/page.tsx`): scroll story with reveal-on-scroll,
+- [x] 6.1 Landing page (`app/page.tsx`): scroll story with reveal-on-scroll,
   count-up counters, animated scroll arrow, board parallax, summon input, six
   suggested dead sites (orkut.com, geocities.com, vine.co, friendster.com,
   del.icio.us, plus.google.com).
-- [ ] 6.2 Séance page (`app/s/[site]/page.tsx`): orchestrates heartbeat → site
+- [x] 6.2 Séance page (`app/s/[site]/page.tsx`): orchestrates heartbeat → site
   rises → chat → certificate from the summon result.
-- [ ] 6.3 `Fog`: WebGL noise shader canvas (no three.js), parts around cursor;
+- [x] 6.3 `Fog`: WebGL noise shader canvas (no three.js), parts around cursor;
   static under reduced motion.
-- [ ] 6.4 `Cursor`: planchette cursor + light trail, grows over interactive
+- [x] 6.4 `Cursor`: planchette cursor + light trail, grows over interactive
   elements, hidden on touch.
-- [ ] 6.5 `Candles`: flicker, brighten near cursor.
-- [ ] 6.6 `Heartbeat`: draws `heartbeatPath` left-to-right; vital stats (first seen,
+- [x] 6.5 `Candles`: flicker, brighten near cursor.
+- [x] 6.6 `Heartbeat`: draws `heartbeatPath` left-to-right; vital stats (first seen,
   last seen, age, peak year, captures) with tabular numbers.
-- [ ] 6.7 `SiteRises`: sandboxed iframe of the `if_` URL, desaturated ghostly
+- [x] 6.7 `SiteRises`: sandboxed iframe of the `if_` URL, desaturated ghostly
   treatment; 8s watchdog → ghost card (title, description, headings).
-- [ ] 6.8 `Board` + `Chat`: Ouija board, letters glow on hover, planchette glides
+- [x] 6.8 `Board` + `Chat`: Ouija board, letters glow on hover, planchette glides
   to spell the reply word; ghost chat with 2–4 sentence replies.
-- [ ] 6.9 `Certificate`: name, born, last seen, age, cause of death, last words,
+- [x] 6.9 `Certificate`: name, born, last seen, age, cause of death, last words,
   captures; PNG download via `html-to-image`.
-- [ ] 6.10 Accessibility pass: keyboard-only flow, focus rings, reduced-motion
+- [x] 6.10 Accessibility pass: keyboard-only flow, focus rings, reduced-motion
   variants, AA contrast.
 
 **Acceptance**: a full séance for `vine.co` works end-to-end in the browser;

@@ -12,7 +12,7 @@ function layout(): Spot[] {
     const n = letters.length;
     [...letters].forEach((ch, i) => {
       const a = Math.PI * (0.5 + spread / 2 - (spread * i) / (n - 1));
-      spots.push({ key: ch, label: ch, x: 500 + rx * Math.cos(a), y: 600 - ry * Math.sin(a), size });
+      spots.push({ key: ch, label: ch, x: Math.round(500 + rx * Math.cos(a)), y: Math.round(600 - ry * Math.sin(a)), size });
     });
   };
   arc("ABCDEFGHIJKLM", 440, 470, 52, 0.76);

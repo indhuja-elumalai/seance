@@ -14,7 +14,7 @@ export default function SiteRises({ site, timestamp, facts }: { site: string; ti
   useEffect(() => {
     loadedRef.current = false;
     setLoaded(false); setFailed(false);
-    const t = setTimeout(() => { if (!loadedRef.current) setFailed(true); }, 9000);
+    const t = setTimeout(() => { if (!loadedRef.current) setFailed(true); }, 8000);
     return () => clearTimeout(t);
   }, [src]);
 
