@@ -72,6 +72,54 @@
         "chatSessionId": "sess_fe4ea18a-631f-47bc-9125-3e65b2e43b76",
         "timestamp": 1796389949580
       }
+    ],
+    "3.1 `computeLifespan`: valid-timestamp filter, per-year distinct `YYYYMM`": [
+      {
+        "executionId": "60aeb45d-75d9-46ae-b02b-ee4fc330497f",
+        "chatSessionId": "sess_fe4ea18a-631f-47bc-9125-3e65b2e43b76",
+        "timestamp": 1796390048749
+      },
+      {
+        "executionId": "60aeb45d-75d9-46ae-b02b-ee4fc330497f",
+        "chatSessionId": "sess_fe4ea18a-631f-47bc-9125-3e65b2e43b76",
+        "timestamp": 1796390362280
+      }
+    ],
+    "3.2 `heartbeatPath`: baseline at `height*0.6`, EKG spike with amplitude ∝": [
+      {
+        "executionId": "60aeb45d-75d9-46ae-b02b-ee4fc330497f",
+        "chatSessionId": "sess_fe4ea18a-631f-47bc-9125-3e65b2e43b76",
+        "timestamp": 1796390048789
+      },
+      {
+        "executionId": "60aeb45d-75d9-46ae-b02b-ee4fc330497f",
+        "chatSessionId": "sess_fe4ea18a-631f-47bc-9125-3e65b2e43b76",
+        "timestamp": 1796390362341
+      }
+    ],
+    "3.3 Unit tests: empty input → `null`, single capture, all-dead tail years,": [
+      {
+        "executionId": "60aeb45d-75d9-46ae-b02b-ee4fc330497f",
+        "chatSessionId": "sess_fe4ea18a-631f-47bc-9125-3e65b2e43b76",
+        "timestamp": 1796390048826
+      },
+      {
+        "executionId": "60aeb45d-75d9-46ae-b02b-ee4fc330497f",
+        "chatSessionId": "sess_fe4ea18a-631f-47bc-9125-3e65b2e43b76",
+        "timestamp": 1796390363023
+      }
+    ],
+    "3.4 fast-check properties: years contiguous and ascending; months 0..12; path": [
+      {
+        "executionId": "60aeb45d-75d9-46ae-b02b-ee4fc330497f",
+        "chatSessionId": "sess_fe4ea18a-631f-47bc-9125-3e65b2e43b76",
+        "timestamp": 1796390048868
+      },
+      {
+        "executionId": "60aeb45d-75d9-46ae-b02b-ee4fc330497f",
+        "chatSessionId": "sess_fe4ea18a-631f-47bc-9125-3e65b2e43b76",
+        "timestamp": 1796390363070
+      }
     ]
   }
 }

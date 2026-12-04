@@ -90,16 +90,16 @@ unchanged), plus `lib/wayback/index.test.ts`.
 
 Implement `lib/heartbeat/index.ts` per `interfaces.md`, plus its test file.
 
-- [ ] 3.1 `computeLifespan`: valid-timestamp filter, per-year distinct `YYYYMM`
+- [x] 3.1 `computeLifespan`: valid-timestamp filter, per-year distinct `YYYYMM`
   counts (0..12), zero-filled contiguous `years` through `nowYear`, `totalCaptures`,
   `peakYear` (ties → earliest), status thresholds (dead: no captures in the last 2
   full years; fading: last full year ≤ 2 months; else alive), `diedYear`,
   `ageYears`, ISO first/last seen.
-- [ ] 3.2 `heartbeatPath`: baseline at `height*0.6`, EKG spike with amplitude ∝
+- [x] 3.2 `heartbeatPath`: baseline at `height*0.6`, EKG spike with amplitude ∝
   `months/12`, flat for 0 months, all coordinates within bounds.
-- [ ] 3.3 Unit tests: empty input → `null`, single capture, all-dead tail years,
+- [x] 3.3 Unit tests: empty input → `null`, single capture, all-dead tail years,
   fading edge case (2 vs 3 months), 12-month peak.
-- [ ] 3.4 fast-check properties: years contiguous and ascending; months 0..12; path
+- [x] 3.4 fast-check properties: years contiguous and ascending; months 0..12; path
   coordinates in bounds and baseline start (design Properties 3 and 4).
 
 **Acceptance**: all unit + property tests pass; statuses match the thresholds exactly.
