@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Sync README usage section",
+      "description": "When the spec tasks.md changes, refresh the 'How I used Kiro' section of README.md",
+      "trigger": "FileSave",
+      "matcher": "\\.kiro/specs/seance-mvp/tasks\\.md$",
+      "action": {
+        "type": "agent",
+        "prompt": "The file .kiro/specs/seance-mvp/tasks.md just changed. Read it, then update the 'How I used Kiro' section of README.md to reflect the current task status. Do not modify any other section of README.md."
+      }
+    }
+  ]
+}

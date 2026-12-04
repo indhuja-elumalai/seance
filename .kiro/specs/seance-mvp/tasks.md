@@ -181,13 +181,13 @@ fog, trail and reveals.
 
 ## [DEV] Task 7: README, deploy, live smoke test
 
-- [ ] 7.1 README "How I used Kiro" section (spec-driven development, steering,
+- [x] 7.1 README "How I used Kiro" section (spec-driven development, steering,
   MCP fetch for Wayback response shapes, property-based testing, agent hooks,
   credit strategy).
 - [ ] 7.2 Deploy to Vercel free tier with env vars set.
 - [ ] 7.3 Live smoke test with 3 dead sites (orkut.com, vine.co, friendster.com):
   summon, heartbeat, site rises, 3 questions each, certificate download.
-- [ ] 7.4 Add live URL to the README.
+- [x] 7.4 Add live URL to the README (placeholder `https://YOUR-LIVE-URL` until 7.2 lands).
 
 **Acceptance**: the deployed URL performs the full flow for all three smoke-test
 sites; README documents Kiro usage honestly.

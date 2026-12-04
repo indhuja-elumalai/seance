@@ -1,0 +1,13 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Run tests on lib change",
+      "description": "Runs npm test whenever a file under lib/ is saved; failures are reported back to the agent to fix",
+      "trigger": "FileSave",
+      "matcher": "lib/.*\\.(ts|tsx)$",
+      "action": { "type": "command", "command": "npm test" },
+      "timeout": 300
+    }
+  ]
+}
