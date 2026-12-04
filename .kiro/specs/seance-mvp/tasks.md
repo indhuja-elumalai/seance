@@ -70,17 +70,17 @@ runs with zero tests, zero failures.
 Implement `lib/wayback/index.ts` exactly per `.kiro/steering/interfaces.md` (signatures
 unchanged), plus `lib/wayback/index.test.ts`.
 
-- [ ] 2.1 `normalizeSite`: trim, strip protocol, `www.`, query, hash, trailing slash;
+- [x] 2.1 `normalizeSite`: trim, strip protocol, `www.`, query, hash, trailing slash;
   lowercase host, keep path; throw `Error("INVALID_URL")` when no valid host.
-- [ ] 2.2 URL builders: `cdxUrl` (exact CDX query from `tech.md`, site
+- [x] 2.2 URL builders: `cdxUrl` (exact CDX query from `tech.md`, site
   URL-encoded), `availabilityUrl`, `rawSnapshotUrl` (`.../web/<ts>id_/<site>`),
   `frameSnapshotUrl` (`.../web/<ts>if_/<site>`).
-- [ ] 2.3 `parseCdx`: header/invalid row skipping, 14-digit filter, dedupe, sort;
+- [x] 2.3 `parseCdx`: header/invalid row skipping, 14-digit filter, dedupe, sort;
   `[]` for malformed.
-- [ ] 2.4 `parseAvailability` and `tsToISODate` with the specified fallbacks.
-- [ ] 2.5 Unit tests: happy paths, junk inputs, paths with `www.`, query/hash
+- [x] 2.4 `parseAvailability` and `tsToISODate` with the specified fallbacks.
+- [x] 2.5 Unit tests: happy paths, junk inputs, paths with `www.`, query/hash
   stripping.
-- [ ] 2.6 fast-check properties: idempotency of `normalizeSite`; `parseCdx` output
+- [x] 2.6 fast-check properties: idempotency of `normalizeSite`; `parseCdx` output
   always sorted, unique, 14 digits (design Properties 1 and 2).
 
 **Acceptance**: all unit + property tests pass; no signature deviations from

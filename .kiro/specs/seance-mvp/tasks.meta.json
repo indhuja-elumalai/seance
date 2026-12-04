@@ -1,0 +1,77 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "2.1 `normalizeSite`: trim, strip protocol, `www.`, query, hash, trailing slash;": [
+      {
+        "executionId": "2607d7ac-eff3-42db-a6e0-159f3e31bc4b",
+        "chatSessionId": "sess_fe4ea18a-631f-47bc-9125-3e65b2e43b76",
+        "timestamp": 1796389025571
+      },
+      {
+        "executionId": "2607d7ac-eff3-42db-a6e0-159f3e31bc4b",
+        "chatSessionId": "sess_fe4ea18a-631f-47bc-9125-3e65b2e43b76",
+        "timestamp": 1796389305257
+      }
+    ],
+    "2.2 URL builders: `cdxUrl` (exact CDX query from `tech.md`, site": [
+      {
+        "executionId": "62d8c767-2e3e-4c1f-ae8f-7cb4789c79c9",
+        "chatSessionId": "sess_fe4ea18a-631f-47bc-9125-3e65b2e43b76",
+        "timestamp": 1796389445774
+      },
+      {
+        "executionId": "62d8c767-2e3e-4c1f-ae8f-7cb4789c79c9",
+        "chatSessionId": "sess_fe4ea18a-631f-47bc-9125-3e65b2e43b76",
+        "timestamp": 1796389505894
+      }
+    ],
+    "2.3 `parseCdx`: header/invalid row skipping, 14-digit filter, dedupe, sort;": [
+      {
+        "executionId": "62d8c767-2e3e-4c1f-ae8f-7cb4789c79c9",
+        "chatSessionId": "sess_fe4ea18a-631f-47bc-9125-3e65b2e43b76",
+        "timestamp": 1796389511459
+      },
+      {
+        "executionId": "62d8c767-2e3e-4c1f-ae8f-7cb4789c79c9",
+        "chatSessionId": "sess_fe4ea18a-631f-47bc-9125-3e65b2e43b76",
+        "timestamp": 1796389647285
+      }
+    ],
+    "2.4 `parseAvailability` and `tsToISODate` with the specified fallbacks.": [
+      {
+        "executionId": "62d8c767-2e3e-4c1f-ae8f-7cb4789c79c9",
+        "chatSessionId": "sess_fe4ea18a-631f-47bc-9125-3e65b2e43b76",
+        "timestamp": 1796389654734
+      },
+      {
+        "executionId": "62d8c767-2e3e-4c1f-ae8f-7cb4789c79c9",
+        "chatSessionId": "sess_fe4ea18a-631f-47bc-9125-3e65b2e43b76",
+        "timestamp": 1796389718928
+      }
+    ],
+    "2.5 Unit tests: happy paths, junk inputs, paths with `www.`, query/hash": [
+      {
+        "executionId": "62d8c767-2e3e-4c1f-ae8f-7cb4789c79c9",
+        "chatSessionId": "sess_fe4ea18a-631f-47bc-9125-3e65b2e43b76",
+        "timestamp": 1796389724922
+      },
+      {
+        "executionId": "62d8c767-2e3e-4c1f-ae8f-7cb4789c79c9",
+        "chatSessionId": "sess_fe4ea18a-631f-47bc-9125-3e65b2e43b76",
+        "timestamp": 1796389796912
+      }
+    ],
+    "2.6 fast-check properties: idempotency of `normalizeSite`; `parseCdx` output": [
+      {
+        "executionId": "62d8c767-2e3e-4c1f-ae8f-7cb4789c79c9",
+        "chatSessionId": "sess_fe4ea18a-631f-47bc-9125-3e65b2e43b76",
+        "timestamp": 1796389804327
+      },
+      {
+        "executionId": "62d8c767-2e3e-4c1f-ae8f-7cb4789c79c9",
+        "chatSessionId": "sess_fe4ea18a-631f-47bc-9125-3e65b2e43b76",
+        "timestamp": 1796389949580
+      }
+    ]
+  }
+}
