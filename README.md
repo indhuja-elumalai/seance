@@ -1,6 +1,6 @@
 # Séance — talk to dead websites
 
-**Live:** https://YOUR-LIVE-URL · **Video:** _add YouTube link_ · **Category:** Resurrection
+**Live:** https://seance-rho.vercel.app/ · **Video:** _add YouTube link_ · **Category:** Resurrection
 
 Type the address of a website that died. Séance reads its remains from the Internet Archive
 and brings it back: its **heartbeat** (captures per year, flatlining when it died), its
