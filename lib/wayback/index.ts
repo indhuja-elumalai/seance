@@ -17,9 +17,10 @@ export function normalizeSite(input: string): string {
   // Strip query and hash (first ? or # wins).
   const cut = s.search(/[?#]/);
   if (cut >= 0) s = s.slice(0, cut);
-
-  // Trailing slashes.
-  s = s.replace(/\/+$/, "");
+  // Whitespace that preceded the query/hash, or that sits around trailing
+  // slashes, is all trailing junk; strip the whole tail so the result is
+  // idempotent.
+  s = s.replace(/[\s/]+$/, "");
 
   // Leading www.
   s = s.replace(/^www\./i, "");

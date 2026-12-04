@@ -108,18 +108,18 @@ Implement `lib/heartbeat/index.ts` per `interfaces.md`, plus its test file.
 
 Implement `lib/ghost/index.ts` per `interfaces.md`, plus its test file.
 
-- [ ] 4.1 `extractPageFacts`: strip scripts/styles/comments (Wayback toolbar),
+- [x] 4.1 `extractPageFacts`: strip scripts/styles/comments (Wayback toolbar),
   tags, decode basic entities; title ≤ 120, description ≤ 300, ≤ 8 headings, text
   ≤ 3000; never throws.
-- [ ] 4.2 `buildSummonMessages` and `buildAskMessages` (last 8 turns only): system
+- [x] 4.2 `buildSummonMessages` and `buildAskMessages` (last 8 turns only): system
   message = persona rules + lifespan facts + page facts; request strict JSON
   `{"opening","causeOfDeath","epitaph","word"}` / `{"reply","word"}`.
-- [ ] 4.3 `parseSummon`, `parseReply` with safe fallbacks (reply: "The veil is thin
+- [x] 4.3 `parseSummon`, `parseReply` with safe fallbacks (reply: "The veil is thin
   tonight… ask again."; summon: deterministic site/dates line).
-- [ ] 4.4 `sanitizeWord`: uppercase A-Z0-9 only, max 8 chars, fallback "GONE".
-- [ ] 4.5 Unit tests: entity decoding, toolbar stripping, length caps, malformed
+- [x] 4.4 `sanitizeWord`: uppercase A-Z0-9 only, max 8 chars, fallback "GONE".
+- [x] 4.5 Unit tests: entity decoding, toolbar stripping, length caps, malformed
   JSON, yes/no word preference in prompts.
-- [ ] 4.6 fast-check properties: `sanitizeWord` always 1–8 chars of A-Z0-9 or GONE;
+- [x] 4.6 fast-check properties: `sanitizeWord` always 1–8 chars of A-Z0-9 or GONE;
   `parseReply`/`parseSummon` never throw on any string; `extractPageFacts` never
   throws and caps hold (design Properties 5, 6, 7).
 
